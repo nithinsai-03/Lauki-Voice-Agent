@@ -45,5 +45,3 @@ python -m voice_agent.main console
 | *"What's the 5G coverage in Bangalore?"* | Returns network status by region |
 | *"I want to speak to a human"* | Creates a support ticket and escalates |
 
----
-Copyright©️ Codebasics Inc. All rights reserved.
